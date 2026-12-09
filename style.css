@@ -1,9 +1,4 @@
-/* =========================================
-   SSRL - Sistema de Seleção e Reserva de Lugares
-   Folha de estilos inicial
-   ========================================= */
 
-/* 1. Configurações gerais */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -40,7 +35,6 @@ button {
     margin: 0 auto;
 }
 
-/* 2. Cabeçalho */
 .cabecalho {
     background-color: var(--cor-superficie);
     border-bottom: 1px solid var(--cor-borda);
@@ -71,7 +65,7 @@ button {
     font-size: 0.9rem;
 }
 
-/* 3. Introdução */
+
 .conteudo-principal {
     padding-top: 48px;
     padding-bottom: 56px;
@@ -123,7 +117,7 @@ h1 {
     font-size: 0.8rem;
 }
 
-/* 4. Área principal e mapa */
+
 .area-selecao {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 280px;
@@ -219,7 +213,7 @@ h1 {
     width: 15px;
 }
 
-/* 5. Legenda */
+
 .legenda {
     display: flex;
     flex-wrap: wrap;
@@ -258,7 +252,7 @@ h1 {
     background-color: var(--cor-ocupado);
 }
 
-/* 6. Painel de resumo */
+
 .painel-resumo h2 {
     margin-bottom: 4px;
 }
@@ -314,7 +308,7 @@ h1 {
     text-align: center;
 }
 
-/* 7. Rodapé */
+
 .rodape {
     padding: 22px 4%;
     border-top: 1px solid var(--cor-borda);
