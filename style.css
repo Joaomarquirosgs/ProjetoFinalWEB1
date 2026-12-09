@@ -1,0 +1,393 @@
+/* =========================================
+   SSRL - Sistema de Seleção e Reserva de Lugares
+   Folha de estilos inicial
+   ========================================= */
+
+/* 1. Configurações gerais */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cor-fundo: #f4f6f8;
+    --cor-superficie: #ffffff;
+    --cor-texto: #202b38;
+    --cor-texto-suave: #687586;
+    --cor-principal: #244b70;
+    --cor-principal-escura: #183650;
+    --cor-borda: #dce2e8;
+    --cor-disponivel: #e8edf2;
+    --cor-selecionado: #3985d6;
+    --cor-ocupado: #c96b62;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+/* 2. Cabeçalho */
+.cabecalho {
+    background-color: var(--cor-superficie);
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.cabecalho-conteudo {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--cor-principal);
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--cor-selecionado);
+}
+
+.subtitulo {
+    color: var(--cor-texto-suave);
+    font-size: 0.9rem;
+}
+
+/* 3. Introdução */
+.conteudo-principal {
+    padding-top: 48px;
+    padding-bottom: 56px;
+}
+
+.introducao {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.etiqueta,
+.sessao-rotulo {
+    color: var(--cor-principal);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+h1 {
+    margin: 7px 0;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    line-height: 1.15;
+}
+
+.descricao,
+.texto-auxiliar {
+    color: var(--cor-texto-suave);
+}
+
+.sessao {
+    display: flex;
+    flex-direction: column;
+    min-width: 170px;
+    padding: 13px 16px;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+}
+
+.sessao strong {
+    font-size: 1.05rem;
+}
+
+.sessao > span:last-child {
+    color: var(--cor-texto-suave);
+    font-size: 0.8rem;
+}
+
+/* 4. Área principal e mapa */
+.area-selecao {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    align-items: start;
+    gap: 22px;
+}
+
+.mapa,
+.painel-resumo {
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 14px;
+    padding: 26px;
+}
+
+.mapa h2,
+.painel-resumo h2 {
+    margin-bottom: 22px;
+    font-size: 1.2rem;
+}
+
+.tela-cinema {
+    width: 76%;
+    min-height: 42px;
+    margin: 0 auto 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #dce7f0, #f5f8fb);
+    border-top: 4px solid #8da7bc;
+    border-radius: 50% 50% 8px 8px / 35% 35% 8px 8px;
+    color: var(--cor-principal);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.mapa-assentos {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.fileira {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.identificador-fileira {
+    width: 18px;
+    color: var(--cor-texto-suave);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.assento {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #cbd4de;
+    border-radius: 8px 8px 5px 5px;
+    background-color: var(--cor-disponivel);
+    color: #435366;
+    cursor: pointer;
+    font-size: 0.75rem;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.assento:not(:disabled):hover {
+    transform: translateY(-3px);
+    border-color: var(--cor-principal);
+}
+
+.assento.selecionado {
+    border-color: var(--cor-selecionado);
+    background-color: var(--cor-selecionado);
+    color: #ffffff;
+}
+
+.assento.ocupado {
+    border-color: var(--cor-ocupado);
+    background-color: var(--cor-ocupado);
+    color: #ffffff;
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+.corredor {
+    width: 15px;
+}
+
+/* 5. Legenda */
+.legenda {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 34px;
+    padding-top: 20px;
+    border-top: 1px solid var(--cor-borda);
+}
+
+.legenda span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--cor-texto-suave);
+    font-size: 0.8rem;
+}
+
+.marcador {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.marcador.disponivel {
+    background-color: var(--cor-disponivel);
+    border: 1px solid #cbd4de;
+}
+
+.marcador.selecionado {
+    background-color: var(--cor-selecionado);
+}
+
+.marcador.ocupado {
+    background-color: var(--cor-ocupado);
+}
+
+/* 6. Painel de resumo */
+.painel-resumo h2 {
+    margin-bottom: 4px;
+}
+
+.texto-auxiliar {
+    margin-bottom: 22px;
+    font-size: 0.85rem;
+}
+
+.informacao-resumo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.informacao-resumo span {
+    color: var(--cor-texto-suave);
+    font-size: 0.82rem;
+}
+
+.informacao-resumo strong {
+    font-size: 1.1rem;
+}
+
+.aviso {
+    margin: 18px 0;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #f1f5f9;
+    color: var(--cor-texto-suave);
+    font-size: 0.78rem;
+}
+
+.botao-confirmar {
+    width: 100%;
+    min-height: 45px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--cor-principal);
+    color: #ffffff;
+    font-weight: 700;
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.nota-botao {
+    display: block;
+    margin-top: 9px;
+    color: var(--cor-texto-suave);
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+/* 7. Rodapé */
+.rodape {
+    padding: 22px 4%;
+    border-top: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    color: var(--cor-texto-suave);
+    font-size: 0.78rem;
+    text-align: center;
+}
+
+.rodape p + p {
+    margin-top: 4px;
+}
+
+/* 8. Responsividade */
+@media (max-width: 800px) {
+    .area-selecao {
+        grid-template-columns: 1fr;
+    }
+
+    .painel-resumo {
+        width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .cabecalho-conteudo {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 2px;
+        padding: 12px 0;
+    }
+
+    .subtitulo {
+        font-size: 0.78rem;
+    }
+
+    .conteudo-principal {
+        padding-top: 30px;
+    }
+
+    .introducao {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sessao {
+        width: 100%;
+    }
+
+    .mapa {
+        padding: 18px 10px;
+    }
+
+    .fileira {
+        gap: 5px;
+    }
+
+    .assento {
+        width: 29px;
+        height: 31px;
+        font-size: 0.68rem;
+    }
+
+    .corredor {
+        width: 7px;
+    }
+
+    .identificador-fileira {
+        width: 13px;
+    }
+
+    .legenda {
+        gap: 12px;
+    }
+}
