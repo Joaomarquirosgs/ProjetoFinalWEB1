@@ -309,7 +309,7 @@ h1 {
     background-color: var(--cor-principal);
     color: #ffffff;
     font-weight: 700;
-    cursor: not-allowed;
+    cursor: pointer;
     opacity: 0.55;
 }
 
