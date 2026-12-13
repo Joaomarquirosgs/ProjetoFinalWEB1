@@ -1,31 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="SSRL - Sistema Web de Seleção e Reserva de Lugares.">
     <title>SSRL | Seleção de Lugares</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="cabecalho">
-        <div class="container cabecalho-conteudo">
-            <a class="logo" href="#" aria-label="Página inicial do SSRL">SSRL<span>.</span></a>
-            <p class="subtitulo">Sistema de Seleção e Reserva de Lugares</p>
-        </div>
-    </header>
-
     <main class="container conteudo-principal">
         <section class="introducao" aria-labelledby="titulo-pagina">
             <div>
-                <p class="etiqueta">CINEMA • SIMULAÇÃO ACADÊMICA</p>
+                <p class="etiqueta">CINEMA</p>
                 <h1 id="titulo-pagina">Escolha seus lugares</h1>
                 <p class="descricao">Selecione os assentos disponíveis para sua sessão.</p>
-            </div>
-            <div class="sessao">
-                <span class="sessao-rotulo">SESSÃO</span>
-                <strong>Sala 01</strong>
-                <span>Filme demonstrativo</span>
             </div>
         </section>
 
@@ -37,7 +23,7 @@
                     <span>TELA DO CINEMA</span>
                 </div>
 
-                <div class="mapa-assentos" aria-label="Mapa ilustrativo com quatro fileiras de oito assentos">
+                <div class="mapa-assentos" aria-label="Mapa ilustrativo com seis fileiras de oito assentos">
                     <div class="fileira">
                         <span class="identificador-fileira">A</span>
                         <button class="assento" type="button" aria-label="Assento A1 disponível">1</button>
@@ -88,6 +74,30 @@
                         <button class="assento" type="button" aria-label="Assento D6 disponível">6</button>
                         <button class="assento ocupado" type="button" disabled aria-label="Assento D7 ocupado">7</button>
                         <button class="assento" type="button" aria-label="Assento D8 disponível">8</button>
+                    </div>                    <div class="fileira">
+                        <span class="identificador-fileira">E</span>
+                        <button class="assento" type="button" aria-label="Assento E1 disponível">1</button>
+                        <button class="assento" type="button" aria-label="Assento E2 disponível">2</button>
+                        <button class="assento" type="button" aria-label="Assento E3 disponível">3</button>
+                        <button class="assento" type="button" aria-label="Assento E4 disponível">4</button>
+                        <span class="corredor" aria-hidden="true"></span>
+                        <button class="assento" type="button" aria-label="Assento E5 disponível">5</button>
+                        <button class="assento" type="button" aria-label="Assento E6 disponível">6</button>
+                        <button class="assento" type="button" aria-label="Assento E7 disponível">7</button>
+                        <button class="assento" type="button" aria-label="Assento E8 disponível">8</button>
+                    </div>
+
+                    <div class="fileira">
+                        <span class="identificador-fileira">F</span>
+                        <button class="assento" type="button" aria-label="Assento F1 disponível">1</button>
+                        <button class="assento" type="button" aria-label="Assento F2 disponível">2</button>
+                        <button class="assento" type="button" aria-label="Assento F3 disponível">3</button>
+                        <button class="assento" type="button" aria-label="Assento F4 disponível">4</button>
+                        <span class="corredor" aria-hidden="true"></span>
+                        <button class="assento" type="button" aria-label="Assento F5 disponível">5</button>
+                        <button class="assento" type="button" aria-label="Assento F6 disponível">6</button>
+                        <button class="assento" type="button" aria-label="Assento F7 disponível">7</button>
+                        <button class="assento" type="button" aria-label="Assento F8 disponível">8</button>
                     </div>
                 </div>
 
@@ -97,8 +107,9 @@
                     <span><i class="marcador ocupado"></i> Ocupado</span>
                 </div>
             </div>
+        </section>
 
-            <aside class="painel-resumo" aria-labelledby="titulo-resumo">
+        <aside class="painel-resumo" aria-labelledby="titulo-resumo">
                 <h2 id="titulo-resumo">Resumo da seleção</h2>
                 <p class="texto-auxiliar">Confira os lugares escolhidos.</p>
 
@@ -112,14 +123,10 @@
                     <strong>1</strong>
                 </div>
 
-                <p class="aviso">Esta página é uma demonstração acadêmica. Nenhuma reserva real será realizada.</p>
-
                 <button class="botao-confirmar" type="button" disabled>
                     Confirmar seleção
                 </button>
-                <small class="nota-botao">Botão ilustrativo — será ativado com JavaScript.</small>
-            </aside>
-        </section>
+        </aside>
     </main>
 
     <footer class="rodape">
