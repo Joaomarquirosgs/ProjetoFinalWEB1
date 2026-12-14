@@ -87,7 +87,7 @@ Por se tratar de uma aplicação web estática, sua execução não exige instal
 
 A aplicação será disponibilizada por meio do **GitHub Pages**, permitindo seu acesso diretamente pelo navegador.
 
-**Link da aplicação:** *Aguardando publicação.*
+**Link da aplicação:** https://joaomarquirosgs.github.io/ProjetoFinalWEB1/
 
 ## 📚 Contexto acadêmico
 
